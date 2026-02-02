@@ -1,0 +1,52 @@
+[
+  {
+    "objectID": "core.html",
+    "href": "core.html",
+    "title": "core",
+    "section": "",
+    "text": "source\n\nfoo\n\ndef foo(\n    \n):",
+    "crumbs": [
+      "core"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Stef van der Struijk’s developer blog",
+    "section": "",
+    "text": "I’ve been wanting to keep a blog for a while now for various reasons:\n\nKeeping track of my design decisions. I’m keeping crude notes about what I’m doing in Obsidian, but I hope by writing blog posts these will be a bit more fleshed out and stand-alone.\nAble to share my experiences and join the sharing community.\nPractice writing and experimenting with coding- and AI-assisted (not by-AI) writing that the SolveIt platform enables.\n\nLet’s try out if a nbdev project is a suitable starting point for blog writing.\n\n\n\n\nDocumentation can be found hosted on this GitHub repository’s: - pages.\nIn the future also hosted on Bearblog?",
+    "crumbs": [
+      "Stef van der Struijk's developer blog"
+    ]
+  },
+  {
+    "objectID": "index.html#about-this-blog",
+    "href": "index.html#about-this-blog",
+    "title": "Stef van der Struijk’s developer blog",
+    "section": "",
+    "text": "I’ve been wanting to keep a blog for a while now for various reasons:\n\nKeeping track of my design decisions. I’m keeping crude notes about what I’m doing in Obsidian, but I hope by writing blog posts these will be a bit more fleshed out and stand-alone.\nAble to share my experiences and join the sharing community.\nPractice writing and experimenting with coding- and AI-assisted (not by-AI) writing that the SolveIt platform enables.\n\nLet’s try out if a nbdev project is a suitable starting point for blog writing.\n\n\n\n\nDocumentation can be found hosted on this GitHub repository’s: - pages.\nIn the future also hosted on Bearblog?",
+    "crumbs": [
+      "Stef van der Struijk's developer blog"
+    ]
+  },
+  {
+    "objectID": "index.html#kanji-origin---kanji-studying-app",
+    "href": "index.html#kanji-origin---kanji-studying-app",
+    "title": "Stef van der Struijk’s developer blog",
+    "section": "Kanji Origin - Kanji studying app",
+    "text": "Kanji Origin - Kanji studying app\nI’m developing a Kanji learning app, because other apps out there are not offering the learning experience I’m looking for. I’m taking the approach of: Doing a few things only, and doing those good. Those things being:\n\nDevelop a sense of what a Kanji could mean (EN translation, pictures, etc)\nAble to read vocabulary (ふりがな)\n\nI don’t have a marketing speech prepared yet, so I’ll leave the introduction to this.\nAs for the tech-stack, I’m taking the following approach: - Rust back-end: Handle all logic in Rust, for a fast, solid and cross-platform product. - Kotlin front-end: The first user of this app is me. I’ve an Android phone and I want to be able to study offline. Only re-doing the UI to e.g. get it to working on the web seems plausible. - Python database creation: Data exploration and wrangling just goes the smoothest in Python for me.\nI have a basic app working with the above stack. However, this is only teaching English meanings for Kanji (1). The database needs to be revamped to support vocab readings. I’m also not happy with the data quality of the most common Kanji resources Kanji apps are build upon. Refer to the following blogpost for more details: 2026-02-02_nbdev_restructure\n\nBlog entries\n\n2026-02-02_nbdev_restructure",
+    "crumbs": [
+      "Stef van der Struijk's developer blog"
+    ]
+  },
+  {
+    "objectID": "2026-02-02_nbdev_restructure.html#kanji-database-construction-repo-setup",
+    "href": "2026-02-02_nbdev_restructure.html#kanji-database-construction-repo-setup",
+    "title": "TODO title",
+    "section": "Kanji database construction repo setup",
+    "text": "Kanji database construction repo setup\nBreakdown of Kanji in components",
+    "crumbs": [
+      "TODO title"
+    ]
+  }
+]
