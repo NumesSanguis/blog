@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "blog"
+  site-url: "https://NumesSanguis.github.io/blog"
+  description: "My personal blog. Starting with keeping track of my Kanji app development. Nbdev for a Notebook style blogging."
+  repo-branch: main
+  repo-url: "https://github.com/NumesSanguis/blog"

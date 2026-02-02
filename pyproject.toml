@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name="blog"
+requires-python=">=3.9"
+dynamic = ["keywords", "description", "version", "readme", "license", "authors", "classifiers", "entry-points", "scripts", "urls"]
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "settings.ini" }, { file = "setup.py" }]
+
+[dependency-groups]
+dev = [
+    "fastcore>=1.8.9",
+    "nbdev>=2.4.6",
+    "nbstripout>=0.8.2",
+]
