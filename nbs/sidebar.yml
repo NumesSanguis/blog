@@ -3,3 +3,4 @@ website:
     contents:
       - index.ipynb
       - 00_core.ipynb
+      - 2026-02-02_nbdev_restructure.ipynb
